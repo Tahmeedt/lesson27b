@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <p>Click the button</p>
+    <button onclick="myFunction()">Try me</button>
+    <p id="result"></p>
+
+    <script>
+
+        function myFunction() {
+            var x = 43;
+            var y = 5;
+            var a = eval("x + y * 2");
+            var b = eval("34 * 2");
+            var c = eval("x - y");
+        
+
+        var res = a + b + c;
+        document.getElementById("result").innerHTML = res;
+        }
+    </script>
+    
+</body>
+</html>
